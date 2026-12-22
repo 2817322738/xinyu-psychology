@@ -1,0 +1,23 @@
+# Only the published site. Local screenshots, drafts, exports, backups and source bundles stay on this computer.
+*
+!*/
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/site/*.css
+!/site/*.js
+!/content/*.js
+!/assets/*.svg
+!/assets/*.css
+!/assets/*.woff2
+!/assets/OFL*.txt
+!/assets/心屿横版.png
+!/闪卡/**/*.js
+!/闪卡/**/*.css
+!/闪卡/**/*.html
+!/闪卡/**/原画.png
+!/闪卡/**/配图/*.webp
+!/闪卡/心灵秘典/art/*.png
+!/闪卡/心灵秘典/base/*.webp
+!/资料/心理学Day02_间隔效应.docx
+!/资料/心理学Day03_合意困难.docx

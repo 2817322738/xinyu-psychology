@@ -1,0 +1,137 @@
+/* An index over existing flashcards. Each field can point to the same lesson. */
+@media(min-width:921px) and (max-width:1170px){
+  .nav-wrap nav{gap:clamp(18px,2vw,23px);margin-left:3.2vw}
+  .nav-wrap .nav-tools{gap:13px}
+  .nav-wrap .search{width:min(21vw,224px)}
+}
+@media(max-width:600px){
+  .nav-wrap nav{padding-inline:1vw;gap:6px}
+  .nav-wrap nav a{font-size:clamp(12.5px,3.55vw,14px);letter-spacing:.035em}
+}
+#intro.teaching-head{padding:clamp(24px,4.7vh,52px) 0 clamp(28px,4.9vh,55px)}
+#intro.teaching-head .titles{gap:9px}
+.practice-index{display:grid;grid-template-columns:minmax(0,1.67fr) minmax(300px,1fr);column-gap:clamp(45px,7.4vw,124px);max-width:1180px;margin:0 auto 30px}
+.practice-index h2{margin:0;font:600 21px/1.55 var(--serif);color:#f3dfb9;letter-spacing:.065em}
+.area-caption,.practice-index aside>h2,.case-questions h2{padding:0 0 13px;border-bottom:1px solid #cfaa7052}
+.area-caption{display:flex;justify-content:space-between;gap:10px;scroll-margin-top:22px;outline:none}
+.area-caption button{font-size:14px;white-space:nowrap;color:var(--accent)}
+.practice-index aside ol,.case-questions ul{margin:0;list-style:none;padding:0}
+.practice-index aside li>*{width:100%;text-align:left;display:flex;align-items:baseline;gap:17px;line-height:1.45;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px;justify-content:flex-start}
+.practice-index aside small{display:block;color:#b4afa3;font-size:13px;margin-top:3px;line-height:1.55}
+.area-no{color:var(--brass);font:400 14px/1.5 var(--serif);letter-spacing:.06em}
+.area-link{margin-left:auto;align-self:center;display:flex;gap:5px;align-items:center;white-space:nowrap;font-size:13px;color:var(--accent)}
+.practice-index aside button:is(:hover,[aria-pressed=true]),.lesson-index button:hover,.case-questions li::before{color:var(--accent)}
+.practice-index aside button[aria-pressed=true]{background:#d3ad6f0c}
+.lesson-index{padding:32px 0 36px;display:grid;grid-template-columns:clamp(135px,14vw,186px) 1fr;gap:clamp(20px,2.7vw,44px);align-items:center}
+.lesson-index+.lesson-index{border-top:1px solid var(--line)}
+.lesson-art.mini{width:100%;box-shadow:0 15px 32px #0009;overflow:hidden;border-radius:7px;aspect-ratio:2/3}
+.lesson-art.mini:hover{outline:1px solid var(--brass);outline-offset:4px}
+.lesson-index-copy{min-width:0;overflow-wrap:anywhere}
+.lesson-issue{color:#c4a979;letter-spacing:.045em;font-size:13px}
+.lesson-index h2{font:600 clamp(22px,2vw,30px)/1.5 var(--serif);display:flex;align-items:baseline;flex-wrap:wrap;column-gap:14px;margin:6px 0;color:var(--text)}
+.lesson-index h2 button{display:block;max-width:100%;overflow-wrap:anywhere;text-align:left}
+.lesson-index h2 small{font:400 15px/1.5 var(--ui);letter-spacing:.015em;color:var(--muted)}
+.lesson-lead,.case-questions li,.practice-index aside small{text-wrap:pretty}
+.lesson-lead{color:#d8d0c1;line-height:1.65;font-size:16px}
+.lesson-links{display:grid;margin-top:20px}
+.lesson-links button{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:15px;padding:12px 0;font-size:14px;text-align:left;border-top:1px solid var(--line)}
+.lesson-links button span:first-child{color:var(--accent);white-space:nowrap;font-size:15px}
+.lesson-links button span+span{color:var(--muted);font-size:13px;line-height:1.55}
+.lesson-links button svg{color:var(--brass)}
+.lesson-links button:hover span{color:#ffe3af}
+.case-questions{margin-top:6px}
+.case-questions ul{padding:13px 0}
+.case-questions li{display:flex;align-items:baseline;gap:15px;padding:7px 0;color:#ddd6c9;line-height:1.65}
+.case-questions li::before{content:"";flex:none;width:5px;height:5px;transform:translateY(-3px) rotate(45deg);background:var(--brass);margin-left:2px}
+/* Keep the four applications together, with one task visible at a time. */
+.turning .read-tabs{gap:clamp(14px,1.95vw,30px)}
+.reading:has(.lesson-work){padding-top:25px}
+.work-switch,.age-picker{display:flex;align-items:stretch;gap:0}
+.work-switch{margin:0 0 26px;border-block:1px solid #e7c78b40}
+.work-switch button,.age-picker button{flex:1 1 0;font-size:14px;min-height:43px;color:#c6c3bb;letter-spacing:.035em}
+.work-switch button[aria-pressed=true]{background:#e7c78b14;color:#f5d296;font-weight:550}
+.work-switch button:is(:hover,:focus-visible),.age-picker button:is(:hover,:focus-visible){color:#ffdfac}
+.lesson-work h2{font-size:clamp(22px,1.85vw,27px);letter-spacing:.035em}
+.lesson-work .type-line{margin:5px 0 22px;color:#c0b6a5;font-size:13px}
+.age-picker{gap:9px;margin:0 0 24px}
+.age-picker button{display:block;line-height:1.6;border:1px solid #ffffff25;border-radius:7px;padding:9px 0;background:#0001;font-variant-numeric:tabular-nums;font-size:16px}
+.age-picker button small{display:block;font-weight:400;margin-top:2px;font-size:13px}
+.age-picker button[aria-pressed=true]{background:#dbb26c12;border-color:#dbb26ca1;color:#f5d192}
+.age-picker button[aria-pressed=true] small{color:#d6bd94}
+.lesson-work h3{font-size:18px;margin:22px 0 8px}
+.lesson-work blockquote{font-size:16px;line-height:1.9;margin:12px 0 20px;border-radius:0;border-left:2px solid var(--brass)}
+.lesson-look{padding-left:15px;border-left:2px solid #cfaa7094;font-size:15px;color:#ccc7bd}
+.lesson-look b{display:block;color:#e6c78b;font-weight:500;margin-bottom:2px;font-size:14px}
+.lesson-work dl{font-size:15px;line-height:1.85;margin:0}
+.lesson-work dl>div{display:grid;grid-template-columns:6.35em 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.lesson-work dt{color:#e8ce9e;font-weight:500}
+.lesson-work dd{margin:0}
+.lesson-work .teaching-evidence{margin-top:25px;border-block:1px solid var(--line);font-size:14px}
+.teaching-evidence summary{padding:10px 0}
+.teaching-evidence[open]{padding-bottom:12px}
+.teaching-evidence dl>div{grid-template-columns:5.4em 1fr;font-size:14px}
+.work-notes{display:block;color:#e6dfd3;margin-top:23px;font-size:15px}
+.work-privacy{display:block;margin-top:10px}
+.work-end{display:flex;justify-content:flex-end;margin-top:25px}
+.work-next{color:var(--accent);font-size:14px;margin-top:12px;min-height:36px}
+.reading [data-question]{scroll-margin-top:24px;outline:none}
+@media(max-width:920px){
+ .practice-index{grid-template-columns:minmax(0,1fr) minmax(235px, .72fr);column-gap:5vw}
+ .lesson-index{grid-template-columns:96px 1fr;align-items:center;gap:20px}
+ .lesson-index-copy{display:contents}
+ .lesson-index .lesson-art{grid-row:1/4;align-self:start}
+ .lesson-index .lesson-links{grid-column:1/-1;margin:0}
+ .lesson-index h2{margin:0}
+ .lesson-index h2 small{font-size:13px}
+ .practice-index aside li>*{gap:9px;font-size:15px}
+ .practice-index aside small{font-size:12.5px}
+ .turning .read-tabs{padding:0 4%;gap:14px}
+ .turning .read-tabs button{font-size:13px}
+ .reading{padding-inline:5%}
+ .age-picker button{font-size:14px}
+ .age-picker button small{font-size:12px}
+}
+@media(max-width:760px){
+ .practice-index{display:block}
+ .practice-index aside{margin-top:26px}
+ .practice-index h2{font-size:19px}
+ .practice-index aside li>*{gap:15px}
+ .practice-index aside small{font-size:13px}
+ .lesson-index{gap:12px 20px;padding:24px 0 20px;grid-template-columns:86px 1fr}
+ .lesson-index h2{font-size:23px}
+ .lesson-index-copy .lesson-links{margin-top:9px}
+ .lesson-links button{gap:12px}
+ .lesson-lead{font-size:14px}
+ .lesson-links button span:first-child{font-size:14px}
+ .lesson-links button span+span{font-size:12.5px}
+ .case-questions li{font-size:14px}
+ #intro.teaching-head{display:flex;justify-content:center;padding:26px 0}
+ #intro.teaching-head .stats{gap:10px}
+}
+@media(max-width:680px){
+ .read-tabs button{flex:none}
+ .turning .read-tabs{padding:0 3.8%;gap:clamp(6px,2.25vw,15px)}
+ .turning .read-tabs button{font-size:clamp(11px,3.37vw,14px)}
+ .reading:has(.lesson-work){padding:18px 5% 34px}
+ .work-switch{margin-bottom:20px}
+ .work-switch button{font-size:clamp(12px,3.55vw,14px)}
+ .age-picker{gap:5px}
+ .age-picker button small{font-size:clamp(11px,3.15vw,13px);letter-spacing:0}
+ .lesson-work dl>div{display:block}
+ .lesson-work dt{margin-bottom:4px}
+ .reading [data-question]{scroll-margin-top:65px}
+ .lesson-work blockquote{padding:14px 17px;font-size:15px}
+}
+@media(max-width:365px){
+ .turning .read-tabs{padding-inline:2.85%;gap:2.05vw}
+ .lesson-index{gap:10px 14px;grid-template-columns:78px 1fr}
+ .lesson-links button{gap:8px}
+ .lesson-links button span+span{font-size:12px}
+ .case-questions li{gap:12px}
+}
+
+.area-options{margin:16px 0 12px;color:var(--muted);font-size:14px}
+.area-options summary{color:var(--accent);cursor:pointer}
+.area-options>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));column-gap:8px;margin-top:8px}
+.area-options label{display:flex;align-items:center;min-height:36px;cursor:pointer;gap:9px}
+.area-options input{accent-color:var(--accent);margin:0;width:16px;height:16px}

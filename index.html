@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101111">
+  <meta name="color-scheme" content="dark">
+  <title>心理学书架 · 心屿</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="site/style.css">
+  <link rel="stylesheet" href="site/inside.css">
+  <link rel="stylesheet" href="site/study.css">
+  <link rel="stylesheet" href="site/original.css">
+  <script src="content/library.js" defer></script>
+  <script src="content/day01.js" defer></script>
+  <script src="content/teaching.js" defer></script>
+  <script src="content/day02.js" defer></script>
+  <script src="content/day03.js" defer></script>
+  <script src="site/covers.js" defer></script>
+  <link rel="stylesheet" href="闪卡/心灵秘典/atlas.css">
+  <link rel="stylesheet" href="site/shelf.css">
+  <script src="闪卡/心灵秘典/data.js" defer></script>
+  <script src="闪卡/心灵秘典/effects.js" defer></script>
+  <link rel="stylesheet" href="闪卡/Day 01 测试效应/拾忆者.css">
+  <script src="闪卡/Day 01 测试效应/拾忆者.js" defer></script>
+  <script src="site/main.js" defer></script>
+  <script src="site/shelf.js" defer></script>
+  <script src="site/reader.js" defer></script>
+  <script src="site/study.js" defer></script>
+  <script src="site/manage.js" defer></script>
+  <link rel="stylesheet" href="site/teaching.css">
+  <script src="site/teaching.js" defer></script>
+  <link rel="stylesheet" href="site/lessons.css">
+  <script src="site/lessons.js" defer></script>
+  <link rel="stylesheet" href="闪卡/Day 02 间隔效应/时光园丁.css">
+  <script src="闪卡/Day 02 间隔效应/时光园丁.js" defer></script>
+  <script src="site/guide-lesson.js" defer></script>
+  <link rel="stylesheet" href="闪卡/Day 03 合意困难/逆风之翼/书架.css">
+  <script src="闪卡/Day 03 合意困难/逆风之翼/书架.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#shelf" aria-label="心屿首页">
+        <svg viewBox="0 0 32 32" width="44" height="44" aria-hidden="true" fill="currentColor">
+          <path id="psyche" d="M16 .8C16.85 3.5 17.75 4.75 20.5 5.45Q17.45 6.35 17.45 9.35V16C21.78 14.24 18.45 7.2 31.45 3.2C30.5 8.35 33.3 14.5 25.75 16.4C28.95 17.35 30 19.4 28.8 23Q26.5 24.8 26.2 28.95Q20.1 25.7 19.4 20.85C25.65 18.75 22.85 12.2 27.7 8.7C21.85 10.35 24.45 17.2 17.45 18.65V22Q17.45 26 16 30.7Q14.55 26 14.55 22V18.65C7.55 17.2 10.15 10.35 4.3 8.7C9.15 12.2 6.35 18.75 12.6 20.85Q11.9 25.7 5.8 28.95Q5.5 24.8 3.2 23C2 19.4 3.05 17.35 6.25 16.4C-1.3 14.5 1.5 8.35 .55 3.2C13.55 7.2 10.22 14.24 14.55 16V9.35Q14.55 6.35 11.5 5.45C14.25 4.75 15.15 3.5 16 .8Z"/>
+        </svg>
+        <span>心屿</span>
+      </a>
+      <nav id="nav" aria-label="书架导航">
+        <a href="#shelf" data-page="shelf">分类书架</a>
+        <a href="#cards" data-page="cards">全部闪卡</a>
+        <a href="#teaching" data-page="teaching">教学应用</a>
+        <a href="#stars" data-page="stars">我的收藏</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="search">
+          <span data-icon="search"></span>
+          <input id="search" placeholder="搜索知识点、英文术语" type="search" role="searchbox" aria-label="搜索知识点、英文术语和分类" autocomplete="off">
+          <kbd>/</kbd><button title="清空搜索" aria-label="清空搜索" data-icon="close" hidden id="clear"></button>
+        </div>
+        <button class="primary add-button" data-action="new"><span data-icon="plus"></span>导入闪卡</button>
+        <button data-action="settings" class="icon-button settings" title="书架设置与备份" aria-label="书架设置与备份" data-icon="settings"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="intro"></div>
+    <div id="gallery" aria-label="书架"></div>
+    <p class="sr-only" id="status" role="status"></p>
+  </main>
+  <footer class="colophon">
+    <a class="brand" href="#shelf" data-action="home" aria-label="心屿，返回分类书架顶部">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" fill="currentColor"><use href="#psyche"/></svg>
+      <span>心屿</span>
+    </a>
+  </footer>
+  <dialog id="reader" aria-labelledby="card-title"></dialog>
+  <dialog id="exhibit" aria-labelledby="plate-name"></dialog>
+  <dialog id="editor" class="modal" aria-labelledby="editor-title"></dialog>
+  <dialog id="settings" class="modal" aria-labelledby="settings-title"></dialog>
+  <dialog id="confirm" class="modal small" aria-labelledby="confirm-title"></dialog>
+  <div id="notifications" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript>请启用浏览器的 JavaScript 功能，才能翻看书架。</noscript>
+</body>
+</html>

@@ -1,0 +1,15 @@
+.tile.wind-hover .rigid{transition:transform .73s cubic-bezier(.2,.71,.22,1),box-shadow .65s ease}
+.tile .wind-frame{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:0;border:0;pointer-events:none;opacity:0;z-index:6;transition:opacity .13s ease;background:transparent}
+.tile.wind-hover :is(.glint,.light){display:none}
+.tile.wind-hover{z-index:6}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.static) .tile.wind-above .rigid{transform:translateY(-6px) scale(1.035) rotateX(var(--wind-x,0deg)) rotateY(var(--wind-y,0deg));transition:transform .32s cubic-bezier(.23,.75,.32,1),box-shadow .4s ease;box-shadow:0 19px 32px -8px #130b11c9,0 1px 3px #edc57c,0 0 27px #d88e4921}
+}
+.focus-panel:has(iframe.native-card[src$="/逆风之翼.html"]) .card-buttons [data-read=flip]{display:none}
+.guide-demo .guide-result{min-height:6em}
+.guide-demo .guide-result strong{color:var(--accent);font-size:16px}
+.guide-demo .timing button{padding:8px 3px}
+.guide-demo .guide-result p:last-child{margin-bottom:0}
+.wind-hint{margin-block:18px 16px;border-block:1px solid #dfbc803d;padding:8px 0;font-size:14px}
+.wind-hint p,.lesson-work .age-intro{font-size:14px;color:#c5beb2}
+.wind-hint summary::marker{color:#cda765}

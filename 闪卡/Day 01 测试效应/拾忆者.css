@@ -1,0 +1,14 @@
+#shiyi-single{margin:0;display:grid;place-items:center;min-height:100vh;min-height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 50% 39%,#392332 0%,#211820 47%,#121316 88%);color-scheme:dark}
+#shiyi-single #stage{position:relative;aspect-ratio:2/3;width:min(91vw,59.4vh,825px);width:min(91vw,59.4dvh,825px);container-type:inline-size;perspective:1480px;touch-action:none;outline-offset:8px;outline-color:#f6cb77;user-select:none}
+#stage .rigid,#stage .face,#stage .picture,.memory-frame{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#stage .rigid,#stage .face{border-radius:4cqw}
+#stage .rigid{box-shadow:0 12px 32px #0b060b9e,0 1px 2px #d29955b5}
+#stage .face{overflow:hidden}
+#stage .rigid,.tile.remembering .rigid{transition:transform .66s cubic-bezier(.19,.72,.18,1),box-shadow .66s ease;pointer-events:none}
+.memory-frame{object-fit:contain;z-index:3}
+.tile.remembering :is(.glint,.light){display:none}
+.tile.remembering{z-index:5}
+@media(prefers-reduced-motion:no-preference){
+ #shiyi-single #stage.recalled .rigid,body:not(.static) .tile.remembering.recalled .rigid{transform:translateY(-6px) scale(1.03) rotateX(var(--memory-x,0deg)) rotateY(var(--memory-y,0deg));box-shadow:0 17px 33px -6px #0d080dbd,0 1px 2px #f6cb778f,0 0 25px #e9ab4819;transition:transform .31s cubic-bezier(.23,.79,.28,1),box-shadow .41s ease}
+}
+.focus-panel:has(iframe.native-card[src$="测试效应.html"]) .card-buttons [data-read="flip"]{display:none}

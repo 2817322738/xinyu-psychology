@@ -1,0 +1,21 @@
+#garden-single{margin:0;display:grid;place-items:center;min-height:100vh;min-height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 47% 42%,#30283a,#191e26 55%,#101317 94%);color-scheme:dark}
+#garden-stage{position:relative;aspect-ratio:2/3;width:min(91vw,59.4vh,825px);width:min(91vw,59.4dvh,825px);container-type:inline-size;perspective:1480px;touch-action:none;outline-offset:8px;outline-color:#ffd582;user-select:none}
+#garden-stage .rigid,#garden-stage .face,#garden-stage .picture,.garden-frame{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#garden-stage .rigid,#garden-stage .face{border-radius:4cqw}
+#garden-stage .rigid{box-shadow:0 11px 32px #0407089e,0 1px 2px #d29955b5}
+#garden-stage .face{overflow:hidden}
+#garden-stage .rigid,.tile.garden-moving .rigid{transition:transform .72s cubic-bezier(.21,.69,.23,1),box-shadow .65s ease;pointer-events:none}
+.garden-frame{object-fit:contain;z-index:4}
+.tile.garden-moving :is(.glint,.light){display:none}
+.tile.garden-moving{z-index:5}
+@media(prefers-reduced-motion:no-preference){
+ #garden-stage.garden-up .rigid,body:not(.static) .tile.garden-moving.garden-up .rigid{transform:translateY(-6px) scale(1.035) rotateX(var(--gx,0deg)) rotateY(var(--gy,0deg));box-shadow:0 20px 33px -8px #09090bbd,0 1px 2px #f6cb778f,0 0 22px #efa64817;transition:transform .33s cubic-bezier(.23,.79,.28,1),box-shadow .41s ease}
+}
+.focus-panel:has(iframe.native-card[src$="/间隔效应.html"]) .card-buttons [data-read="flip"]{display:none}
+body.garden-grown #garden-stage .face::after,body.garden-grown :is(.face,.mini):has(> .picture[src="闪卡/Day 02 间隔效应/原画.png"])::after{content:"";position:absolute;display:block;pointer-events:none;inset:0;opacity:1;background:var(--garden-history) center/100% 100% no-repeat;z-index:2}
+.reading .garden-log{border-top:1px solid #b69f7444;padding-top:19px;margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.reading .garden-log h3{margin:0 0 3px}
+.reading .garden-log>div{flex:1 1 205px;font-size:13px;line-height:1.8;color:#c8b99d}
+.reading .garden-log button{margin:0;min-height:39px;white-space:nowrap;color:#f2d395;border-color:#ddb65d59}
+.reading .garden-log button:disabled{background:#35403536;color:#b7c4a9;border-color:#677c604d;cursor:default}
+.reading .garden-log small{color:#aaa49a;font:13px/1.8 var(--ui);flex-basis:100%}

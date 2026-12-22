@@ -1,0 +1,84 @@
+.read-tabs{position:relative;gap:clamp(18px,2.15vw,32px)}
+.reading h4{font-size:17px;margin:24px 0 12px;line-height:1.7;color:#f2efe8;font-weight:550}
+.reading small{font-size:13px;line-height:1.55;color:#b0b0b6}
+.reading h4 small,dt small{display:block;margin-top:4px;font-weight:400}
+.reading [id^=unit]{scroll-margin:26px;outline:0}
+.reading ul{padding-left:24px}
+.reading li::marker{color:#d8c7ab}
+.reading .cite{display:inline-block;font-size:13px;color:#e6cea2;text-decoration:none;margin-right:17px}
+.reading .cite:hover{text-decoration:underline}
+.reading .cite svg{margin-left:3px}
+.reading .term-pair b{display:block;color:#ded9ce;font-size:15px;font-weight:550;margin-bottom:4px}
+.term-pair{margin:18px 0;font-size:15px;line-height:1.8}
+.term-pair p{padding-top:12px;border-top:1px solid var(--line)}
+.map{border-block:1px solid var(--line);margin-top:26px;font-size:15px}
+.map>summary{padding:10px 0;color:#ded2bc}
+.tree{padding:6px 0 16px;line-height:1.6}
+.branch{position:relative;margin-left:1.1em;padding-left:1.6em}
+.branch::before{content:"";position:absolute;left:0;top:0;bottom:1em;width:1px;background:#ffffff26}
+.branch>div:not(.branch){position:relative;line-height:2.25}
+.branch>div:not(.branch)::before,.branch.inline::after{content:"";position:absolute;top:1.1em;right:calc(100% + .4em);background:#ffffff26;width:1.2em;height:1px}
+.branch button,.map-end button{color:#b8d2f7;font-size:15px}
+.branch button:hover,.map-end button:hover{text-decoration:underline;text-underline-offset:4px}
+.branch small{padding-left:1em}
+.branch.inline{display:flex;gap:1em;min-height:2.2em;flex-wrap:wrap}
+.branch.inline::after{right:unset;left:.05em}
+.map-end{display:flex;gap:20px;padding-bottom:18px}
+.sequence,.timing,.bridge{display:flex;align-items:center;gap:8px;font-size:14px}
+.sequence{margin:22px 0 0}
+.sequence>svg,.bridge>svg{color:#afadb1}
+.sequence button,.timing button{display:block;flex:1;text-align:center;padding:9px 4px;border:1px solid var(--line);border-radius:8px;color:#c8c9d1}
+.sequence small{display:block;font-size:12px}
+.sequence [aria-pressed=true],.timing [aria-pressed=true]{background:#c2d7ee13;border-color:#a9c5e2aa;color:#c0defe}
+#process-answer{margin:18px 0;font-size:15px;line-height:1.8}
+#process-answer p{margin-top:5px;color:#bdbfc6}
+.pairs{font-size:15px;line-height:1.8}
+.pairs div{display:grid;grid-template-columns:32% 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.pairs dt{color:#ebdaba;font-weight:500}
+.pairs dd{margin:0;align-self:center}
+.experiment,.example{margin:20px 0;background:#10111491;padding:20px 24px;border-radius:12px}
+.experiment figcaption{font-size:16px;font-weight:500}
+.timing{margin:18px 0 22px}
+.timing button{padding:4px}
+.barline{display:flex;align-items:center;font-size:14px;gap:12px;color:#d8d9df;margin:6px 0}
+.barline>span:first-child{min-width:4.5em}
+.rail{flex:1;height:12px;border-radius:3px;background:#ffffff0d}
+.rail span{display:block;transition:width .42s var(--smooth);height:100%;background:#e1c398;border-radius:inherit}
+.barline+.barline .rail span{background:#93bee9}
+.barline b{font-weight:500;min-width:3em;font-variant-numeric:tabular-nums;text-align:right}
+#gap{margin:15px 0 7px;font-size:15px;line-height:1.7}
+.experiment small{display:block;margin-bottom:8px}
+.example{font-size:14px}
+.example b{font-weight:500;color:var(--accent)}
+.example p{margin:6px 0 16px}
+.associations{display:flex;gap:27px;align-items:center;justify-content:center}
+.associations strong{font-weight:500;color:#c1dcfa}
+.associations>span{position:relative;padding-left:17px;border-left:1px solid #ffffff42}
+.associations>span:before{content:"";position:absolute;left:-16px;top:50%;width:16px;height:1px;background:#ffffff42}
+.associations>span>span{display:block;position:relative}
+.associations>span>span:before{content:"";position:absolute;left:-17px;top:50%;width:10px;height:1px;background:#ffffff42}
+.bridge{justify-content:space-evenly;gap:8px;text-align:center;color:#c1dcfa}
+@media(max-width:1050px){
+  .turning .read-tabs{gap:17px;padding:0 5%}
+  .read-tabs button{font-size:14px}
+}
+@media(max-width:680px){
+  .turning .read-tabs{gap:18px;position:sticky;top:0}
+  .reading [id^=unit]{scroll-margin:65px}
+  .branch{margin-left:.55em;padding-left:1.15em}
+  .branch>div:not(.branch)::before{width:.75em}
+  .map-end button,.branch button{font-size:14px}
+  .pairs,.term-pair{font-size:14px}
+  .experiment,.example{padding:16px 13px}
+  .sequence{gap:4px}
+  .sequence small{font-size:11px}
+  .sequence>svg{width:12px}
+  .bridge{flex-direction:column;gap:3px}
+  .bridge svg{transform:rotate(90deg)}
+  .read-tabs button{font-size:13px}
+}
+@media(max-width:415px){
+  .turning .read-tabs{gap:12px;padding:0 4%}
+  .turning .read-tabs button{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.rail span{transition:none}}
